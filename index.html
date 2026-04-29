@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Check 360 Coviran</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#137b13" />
+
+  <!-- ESTILOS -->
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- PWA -->
+  <link rel="manifest" href="./manifest.json" />
+</head>
+<body>
+
+  <!-- HEADER CORPORATIVO -->
+  <header class="hero">
+    <img
+      class="logo"
+      src="https://upload.wikimedia.org/wikipedia/commons/4/47/COVIRAN_logo.svg"
+      alt="Coviran"
+    />
+    <h1>Check 360 Coviran</h1>
+    <p class="subtitle">Modelo tienda Covirán</p>
+    <span class="step-indicator">1/7</span>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main>
+
+    <!-- PASO 1: CHECK-IN -->
+    <section class="step active" data-step="1">
+      <h2>Datos de contacto</h2>
+
+      <label>
+        Nº socio y nombre
+        <input type="text" id="socio" />
+      </label>
+
+      <label>
+        Población
+        <input type="text" id="poblacion" />
+      </label>
+
+      <label>
+        Interlocutor de la visita
+        <input type="text" id="interlocutor" />
+      </label>
+
+      <label>
+        Fecha de la visita
+        <input type="date" id="fecha" />
+      </label>
+
+      <label>
+        Hora de la visita
+        <input type="time" id="hora" />
+      </label>
+    </section>
+
+    <!-- PASO 2: VISIÓN 360 -->
+    <section class="step" data-step="2">
+      <h2>Visión 360º del negocio</h2>
+
+      <label>
+        Integración tienda (%)
+        <input type="number" id="integracion_tienda" />
+      </label>
+
+      <label>
+        Integración zona (%)
+        <input type="number" id="integracion_zona" />
+      </label>
+
+      <label>
+        Evolución ventas (%)
+        <input type="number" id="evolucion_ventas" />
+      </label>
+
+      <label>
+        Evolución compras (%)
+        <input type="number" id="evolucion_compras" />
+      </label>
+
+      <label>
+        Familias que crecen / decrecen
+        <textarea id="familias_evolucion" rows="3"></textarea>
+      </label>
+    </section>
+
+    <!-- PASO 3: TOP FAMILIAS -->
+    <section class="step" data-step="3">
+      <h2>Top familias</h2>
+
+      <label>Congelados
+        <input type="text" id="top_congelados" />
+      </label>
+
+      <label>Droguería
+        <input type="text" id="top_drogueria" />
+      </label>
+
+      <label>Perfumería
+        <input type="text" id="top_perfumeria" />
+      </label>
+
+      <label>Ultramarinos
+        <input type="text" id="top_ultramarinos" />
+      </label>
+
+      <label>Bebidas
+        <input type="text" id="top_bebidas" />
+      </label>
+
+      <label>Charcutería
+        <input type="text" id="top_charcuteria" />
+      </label>
+    </section>
+
+    <!-- PASO 4: FRESCOS -->
+    <section class="step" data-step="4">
+      <h2>Frescos</h2>
+
+      <label>Frutería (observaciones)
+        <textarea id="fruteria_obs" rows="2"></textarea>
+      </label>
+
+      <label>Carnicería (observaciones)
+        <textarea id="carniceria_obs" rows="2"></textarea>
+      </label>
+
+      <label>Charcutería (observaciones)
+        <textarea id="charcuteria_obs" rows="2"></textarea>
+      </label>
+
+      <label>Panadería (observaciones)
+        <textarea id="panaderia_obs" rows="2"></textarea>
+      </label>
+    </section>
+
+    <!-- PASO 5: OPERATIVA -->
+    <section class="step" data-step="5">
+      <h2>Operativa de tienda</h2>
+
+      <label>Frenteo
+        <input type="text" id="frenteo" />
+      </label>
+
+      <label>Gestión de faltas
+        <input type="text" id="faltas" />
+      </label>
+
+      <label>Orden y limpieza
+        <input type="text" id="orden_limpieza" />
+      </label>
+
+      <label>Expositores / cabeceras
+        <input type="text" id="expositores" />
+      </label>
+    </section>
+
+    <!-- PASO 6: OTROS / CAMPAÑAS -->
+    <section class="step" data-step="6">
+      <h2>Otros / Campañas</h2>
+
+      <label>Acuerdos activos
+        <textarea id="acuerdos" rows="2"></textarea>
+      </label>
+
+      <label>Necesidades de formación
+        <textarea id="formacion" rows="2"></textarea>
+      </label>
+
+      <label>Canal de comunicación preferido
+        <input type="text" id="canal_comunicacion" />
+      </label>
+    </section>
+
+    <!-- PASO 7: CIERRE -->
+    <section class="step" data-step="7">
+      <h2>Cierre de la visita</h2>
+
+      <label>Acciones / compromisos
+        <textarea id="compromisos" rows="4"></textarea>
+      </label>
+
+      <label>Observación final
+        <textarea id="observacion_final" rows="5"></textarea>
+      </label>
+    </section>
+
+    <!-- NAVEGACIÓN -->
+    <div class="nav-buttons">
+      <button id="prev">Anterior</button>
+      <button id="next">Siguiente</button>
+    </div>
+
+  </main>
+
+  <!-- LÓGICA -->
+  <script src="./app.js"></script>
+</body>
+</html>

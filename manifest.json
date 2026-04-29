@@ -1,0 +1,10 @@
+{
+  "name": "Check 360 Coviran",
+  "short_name": "Check360",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#137b13",
+  "theme_color": "#137b13",
+  "icons": []
+}
+``

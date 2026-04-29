@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: #eef6ec;
+  color: #1f2937;
+}
+
+/* HEADER */
+.hero {
+  background-color: #137b13;
+  color: #ffffff;
+  padding: 28px 20px;
+  border-bottom-left-radius: 28px;
+  border-bottom-right-radius: 28px;
+  position: relative;
+}
+
+.logo {
+  max-width: 140px;
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.step-indicator {
+  position: absolute;
+  bottom: 12px;
+  right: 20px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* CONTENIDO */
+main {
+  background-color: #ffffff;
+  margin: -20px auto 0;
+  padding: 24px 20px;
+  border-radius: 20px;
+  max-width: 520px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+/* FORM */
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #137b13;
+}
+
+/* STEPS */
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+}
+
+/* NAVEGACIÓN */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
+.nav-buttons button {
+  width: 48%;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+#prev {
+  background-color: #e5e7eb;
+}
+
+#next {
+  background-color: #137b13;
+  color: #ffffff;
+}
+``
